@@ -60,3 +60,7 @@ go vet ./...
 ```
 
 The scanner accepts lines up to 1 MiB. Larger records should be split before ingestion.
+
+## Notes
+
+Empty input yields an empty result set: the table prints only its header, while `--json` prints `[]`. Missing grouping keys are reported as `unknown`.
